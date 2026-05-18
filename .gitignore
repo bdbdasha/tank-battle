@@ -8,3 +8,9 @@ desktop.ini
 .idea/
 *.swp
 *.swo
+# RPA runtime artifacts
+error_screenshots/
+logs/
+__pycache__/
+*.pyc
+.claude/
