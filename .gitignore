@@ -1,0 +1,10 @@
+# MacOS
+.DS_Store
+# Windows
+Thumbs.db
+desktop.ini
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
